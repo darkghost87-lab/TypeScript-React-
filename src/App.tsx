@@ -6,6 +6,7 @@ import List from "./Components/generics/List";
 import RandomNumber from "./Components/Restriction/RandomNumber";
 import Toast from "./Components/TemplateLiterals/Toast";
 import CustomButton from "./Components/html/Button";
+import Text from "./Components/Polymorphic/Text";
 
 function App() {
   const person = {
@@ -61,6 +62,18 @@ function App() {
       <RandomNumber value={10} isPositive={true} />
       <Toast position="center" />
       <CustomButton variant="secondary">Hello Man. How are you</CustomButton>
+      <Text size="lg" color="primary">
+        Heading
+      </Text>
+      <Text As="button" color="primary" size="md">
+        Click me
+      </Text>
+      <Text As="h1" color="primary" size="md">
+        Heey man
+      </Text>
+      <Text As="label" htmlFor="someId" color="primary" size="md">
+        Heey man
+      </Text>
     </div>
   );
 }
